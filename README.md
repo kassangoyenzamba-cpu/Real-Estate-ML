@@ -1,5 +1,12 @@
 # Real Estate Price Prediction Dashboard, Modular Edition
 
+# 🚀 Live Application
+
+Click the link below to open the interactive dashboard in a new tab:
+
+<a href="https://jj5rcnicp2wkdrfdslhypd.streamlit.app/" target="_blank">👉 Open Real Estate ML Dashboard</a>
+
+
 Same functionality as the single file version, restructured into the
 `src/` / `components/` / `tests/` architecture used for the other
 dashboards in this project: model logic separated from UI, cacheable
